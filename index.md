@@ -2,7 +2,9 @@
 
 This white paper examines discussion topics from the Manjaro Third-Party Software forum, delivered in the category and AppImage entity search tables (TAB1 and TAB2). The analysis identifies which technical problem categories occur most frequently in the sampled discussions and their associated named entities. Installation, updating, and removal issues are the largest problem category, accounting for eight of the fourteen discussions in the category search sample. The AppImage search sample revealed that loading and startup issues dominate eight of the thirteen discussions, with nine named entities in the corresponding logic tree.
 > *Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
+
 ---
+
 ## Installation, updating, and removal problems dominate the Manjaro Third-Party Software category search results.
 
 The Manjaro Third-Party Software category search sample contains fourteen discussion topics relating to application and technical problems. The sample represented in TAB1 raises the question of which technical problem category occurs most frequently among these discussion topics. Installation, updating, and removal problems were recorded as the most frequent problem category, appearing in eight discussions and involving nine named entities in DIA1.
