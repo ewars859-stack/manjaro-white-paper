@@ -1,14 +1,14 @@
-# Installation, updating, and removal problems dominate the Manjaro category search, while loading and startup issues dominate the AppImage discussions and associated named entities.
+# Installation, updating, and removal problems involving Python 3.11, OpenShot, and DaVinci Resolve account for eight of fourteen Manjaro Third-Part Software discussions, while loading and startup problems involving AppImage Launcher, PCSX2, and VSCodium account for eight of thirteen AppImage discussions. 
 
-This white paper examines discussion topics from the Manjaro Third-Party Software forum, delivered in the category and AppImage entity search tables (TAB1 and TAB2). The analysis identifies which technical problem categories occur most frequently in the sampled discussions and their associated named entities. Installation, updating, and removal issues are the largest problem category, accounting for eight of the fourteen discussions in the category search sample. The AppImage search sample revealed that loading and startup issues dominate eight of the thirteen discussions, with nine named entities in the corresponding logic tree.
+Given the limited time and resources available to Manjaro developers, identifying recurring technical issues within the Manjaro Third-Party Software forum is necessary for helping developers determine which software applications and technical problems warrant greater attention. This white paper examines discussion topics from the Manjaro Third-Party Software forum, delivered in the category and AppImage entity search tables (TAB1 and TAB2). The analysis identifies which technical problem categories occur most frequently in the sampled discussions and their associated named entities. Installation, updating, and removal issues are the largest problem category, accounting for eight of the fourteen discussions in the category search sample. The AppImage search sample revealed that loading and startup issues dominate eight of the thirteen discussions, with nine named entities in the corresponding logic tree.
 
 > *Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
 
 ---
 
-## Installation, updating, and removal problems dominate the Manjaro Third-Party Software category search results.
+## Installation, updating, and removal problems account for eight of fourteen Manjaro-Third Party Software discussions, involving Python 3.11, OpenShot, KWin, DaVinci Resolve, Manjaro Linux, ThermalRight, Sudo, Linuxtrack, and Wine-Bridge. 
 
-The Manjaro Third-Party Software category search sample contains fourteen discussion topics relating to application and technical problems. The sample represented in TAB1 raises the question of which technical problem category occurs most frequently among these discussion topics. Installation, updating, and removal problems were recorded as the most frequent problem category, appearing in eight discussions and involving nine named entities in DIA1.
+To determine which technical issues warrant further investigation, Manjaro developers must identify which categories of technical problems recur most frequently in forum discussions. The Manjaro Third-Party Software category search sample contains fourteen discussion topics relating to application and technical problems. The sample represented in TAB1 raises the question of which technical problem category occurs most frequently among these discussion topics. Installation, updating, and removal problems were recorded as the most frequent problem category, appearing in eight discussions and involving nine named entities in DIA1.
 
 | Sample Number | Topic | Replies | Views | Tags | Named Entity 1 | Named Entity 2 | Named Entity 3 | Problem |
 |---|---|---|---|---|---|---|---|---|
@@ -66,10 +66,10 @@ The Manjaro Third-Party Software category search sample contains fourteen discus
  
 ---
 
-## Loading and startup problems dominate the AppImage entity search sample.
+## Loading and startup problems account for eight of thirteen sampled AppImage discussions, involving AppImage Launcher, PCSX2, VSCodium, Bauh, as well as technical components libwebkit2gtk-4.0.so.37, libgio, libicuuc.so.76, and kioslave5.
 
   
-The Manjaro Third-Party Software AppImage entity search sample identified thirteen discussion topics related to software and technical problems. The sample presented in TAB2 raises the question of which technical problem category occurs most frequently among the AppImage entity search results. The findings reveal that loading and startup problems represent the most frequent problem category among the thirteen AppImage discussions.
+The variety of technical issues reported by AppImage users makes it difficult for Manjaro developers to determine which problems warrant further investigation. The Manjaro Third-Party Software AppImage entity search sample identified thirteen discussion topics related to software and technical problems. The sample presented in TAB2 raises the question of which technical problem category occurs most frequently among the AppImage entity search results. The findings reveal that loading and startup problems represent the most frequent problem category among the thirteen AppImage discussions.
 
 
 | Sample Number | Topic | Replies | Views | Activity | Tags | Named Entity 1 | Named Entity 2 | Named Entity 3 | Problem |
@@ -95,10 +95,10 @@ The Manjaro Third-Party Software AppImage entity search sample identified thirte
 ---
 
  
-## Loading and startup problems account for the greatest number of named entities in the AppImage logic tree.
+## Loading and startup problems are associated with nine distinct software and technical components, including AppImage, AppImage Launcher, PCSX2, VSCodium, Bauh, libwebkit2gtk-4.0.so.37, libgio, libicuuc.so.76, and kioslave5, exceeding all other problem categories in the AppImage sample.
 
  
-The Manjaro Third-Party Software AppImage search results are organized into a logic tree (DIA2) that groups named entities by their respective problem categories. DIA2 introduces the question of which technical problem category contains the greatest number of named entities. The logic tree establishes loading and startup problems to be the largest category, containing nine named entities.
+To better understand the scope of reported AppImage problems, Manjaro developers must identify which software applications and technical components are associated with each problem category. The Manjaro Third-Party Software AppImage search results are organized into a logic tree (DIA2) that groups named entities by their respective problem categories. DIA2 introduces the question of which technical problem category contains the greatest number of named entities. The logic tree establishes loading and startup problems to be the largest category, containing nine named entities.
 
  
 ```
